@@ -1,0 +1,6 @@
+node_modules/
+.code0/
+frontend/dist/
+.env
+.env.*
+!.env.example
